@@ -1,10 +1,11 @@
 Welcome to Sulaymaniya Deployment - [MCP](https://www.mirantis.com/software/mcp/) [Ocata](https://www.openstack.org/software/ocata/)
-Preface
+
+[[ Preface | Preface]]
 
 [[ HLD | Sulaymaniya HLD]]
 
-LLD
+[[ LLD | Sulaymaniya HLD]]
 
-Project Status
+[[ Project Status | Status  ]]
 
-Dates
+[[ Dates | Dates ]]
